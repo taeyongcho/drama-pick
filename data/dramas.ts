@@ -35,12 +35,150 @@ export type Drama = {
 
 export const DRAMAS: Drama[] = [
   {
-    slug: "flex-x-cop-2",
-    title: "재벌X형사 2",
+    slug: "good-partner-2",
+    title: "굿파트너 2",
     broadcaster: "SBS",
     schedule: "금·토 밤 9시 50분",
     year: 2026,
     status: "방영중",
+    cast: ["장나라", "김혜윤", "박해진", "표지훈"],
+    synopsis:
+      "이혼 전문 변호사 차은경이 돌아왔다. 신입 강혜성, 라이벌 박태수와 얽히는 로펌 이혼 소송극 시즌 2. 변호사 오피스룩의 정석을 보여주는 드라마.",
+    items: [
+      {
+        id: "ep1-chaeunkyung-wool-coat",
+        episode: 1,
+        character: "차은경",
+        actor: "장나라",
+        category: "아우터",
+        emoji: "🧥",
+        name: "카멜 울 싱글 코트",
+        sceneNote:
+          "시즌 2 초반 출근길·법원 외경 신의 차은경 시그니처 겨울 오피스룩. 카멜톤 싱글 코트.",
+        buyUrl: coupangSearch("여성 카멜 울 싱글 코트"),
+        similar: [
+          {
+            label: "비슷한 무드 핸드메이드 코트",
+            url: coupangSearch("여성 핸드메이드 울 코트 카멜"),
+            priceHint: "10만원대",
+          },
+          {
+            label: "울 혼방 저렴이 버전",
+            url: coupangSearch("여성 울혼방 싱글 코트"),
+            priceHint: "6만원대",
+          },
+        ],
+        verified: false,
+      },
+      {
+        id: "ep2-chaeunkyung-suit",
+        episode: 2,
+        character: "차은경",
+        actor: "장나라",
+        category: "수트",
+        emoji: "👩‍⚖️",
+        name: "블랙 테일러드 수트 셋업",
+        sceneNote:
+          "법정 변론 신의 기본 착장. 각 잡힌 블랙 테일러드 재킷과 슬랙스 셋업.",
+        buyUrl: coupangSearch("여성 블랙 테일러드 수트 셋업"),
+        similar: [
+          {
+            label: "비슷한 핏 자켓 단품",
+            url: coupangSearch("여성 테일러드 자켓 블랙"),
+            priceHint: "5만원대",
+          },
+          {
+            label: "와이드 슬랙스",
+            url: coupangSearch("여성 블랙 와이드 슬랙스"),
+            priceHint: "3만원대",
+          },
+        ],
+        verified: false,
+      },
+      {
+        id: "ep3-chaeunkyung-tote",
+        episode: 3,
+        character: "차은경",
+        actor: "장나라",
+        category: "가방",
+        emoji: "👜",
+        name: "블랙 레더 토트백",
+        sceneNote:
+          "서류 뭉치가 통째로 들어가는 변호사 토트백. 출퇴근·법원 이동 신마다 등장.",
+        buyUrl: coupangSearch("여성 레더 토트백 서류가방"),
+        similar: [
+          {
+            label: "비슷한 스퀘어 토트",
+            url: coupangSearch("여성 스퀘어 토트백 블랙"),
+            priceHint: "4만원대",
+          },
+          {
+            label: "노트북 수납 오피스백",
+            url: coupangSearch("여성 노트북 토트백"),
+            priceHint: "3만원대",
+          },
+        ],
+        verified: false,
+      },
+      {
+        id: "ep4-kanghyesung-coat",
+        episode: 4,
+        character: "강혜성",
+        actor: "김혜윤",
+        category: "아우터",
+        emoji: "🧣",
+        name: "그레이 체크 맥시 코트",
+        sceneNote:
+          "신입 변호사 강혜성의 첫 겨울 외근 신. 차은경과 대비되는 부드러운 체크 코트 룩.",
+        buyUrl: coupangSearch("여성 체크 롱코트 그레이"),
+        similar: [
+          {
+            label: "비슷한 체크 코트 저렴이",
+            url: coupangSearch("여성 울 체크 코트"),
+            priceHint: "7만원대",
+          },
+          {
+            label: "포인트 니트 머플러",
+            url: coupangSearch("여성 니트 머플러"),
+            priceHint: "1만원대",
+          },
+        ],
+        verified: false,
+      },
+      {
+        id: "ep5-parktaesu-suit",
+        episode: 5,
+        character: "박태수",
+        actor: "박해진",
+        category: "수트",
+        emoji: "🕴️",
+        name: "네이비 더블 수트",
+        sceneNote:
+          "상대측 변호사 박태수의 등장 신. 차은경 진영과 각을 세우는 네이비 더블 브레스티드 수트.",
+        buyUrl: coupangSearch("남자 네이비 더블 수트"),
+        similar: [
+          {
+            label: "비슷한 더블 자켓",
+            url: coupangSearch("남자 더블 브레스티드 자켓 네이비"),
+            priceHint: "8만원대",
+          },
+          {
+            label: "실크 타이 포인트",
+            url: coupangSearch("남자 실크 넥타이"),
+            priceHint: "1만원대",
+          },
+        ],
+        verified: false,
+      },
+    ],
+  },
+  {
+    slug: "flex-x-cop-2",
+    title: "재벌X형사 2",
+    broadcaster: "SBS",
+    schedule: "2026.8.7 ~ 9.19 (14부작)",
+    year: 2026,
+    status: "종영",
     cast: ["안보현", "정은채", "곽시양"],
     synopsis:
       "재벌 3세 이진이수가 재력과 인맥, 두뇌로 사건을 해결하는 수사극 시즌 2. 명품 수트와 슈퍼카가 쏟아지는 '재벌 형사'의 귀환.",
